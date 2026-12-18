@@ -1,0 +1,21 @@
+{
+  "name": "sand-mmo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.176.0"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sand-mmo",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-01-01",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "CHUNK",
+        "class_name": "ChunkDO"
+      },
+      {
+        "name": "ATLAS",
+        "class_name": "WorldAtlasDO"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["ChunkDO"]
+    },
+    {
+      "tag": "v2",
+      "new_sqlite_classes": ["WorldAtlasDO"]
+    }
+  ]
+}
